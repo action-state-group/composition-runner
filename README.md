@@ -8,13 +8,16 @@ without entangling review of this layer with either profile repo.
 
 ## Status
 
-**Repo scaffold only — no runner source imported yet.** See
-`docs/PROVENANCE.md` for the full known coordinate and the exact TODO
-blocking baseline import.
+**Historical baseline imported; successor runner not implemented.** The file at
+`interop/deliverable_b_runner.py` is the provenance-preserved baseline from
+`tyche-institute/machine-mandate` commit `f370f3a5`. It is explicitly a
+**HISTORICAL DEFECT-BEARING NON-EVIDENTIARY BASELINE — NOT THE SUCCESSOR
+RUNNER**. See `docs/PROVENANCE.md` for the source coordinate, SHA-256 value,
+and an independent verification recipe.
 
 ## Boundary
 
-- Public composition-runner, **non-evidentiary rehearsal only**.
+- Composition-runner work remains **non-evidentiary rehearsal only**.
 - No final-run credential, no manifest v0.6 content, no evidence-generating
   execution — all NOT AUTHORIZED per Scott until further notice.
 - Visibility: **private** by default. Final public flip is a separate
